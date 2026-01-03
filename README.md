@@ -27,6 +27,12 @@ A complete e-commerce web application built using **React**, **Zustand**, and **
 
 ---
 
+## 🚀 Live Demo
+
+👉 **Live URL:** https://e-commerceapp-zeta.vercel.app/
+
+---
+
 ## 📸 Screenshots
 ### Home
 ![Home Page](./images/home.png)
